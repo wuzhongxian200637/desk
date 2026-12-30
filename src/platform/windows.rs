@@ -2088,7 +2088,7 @@ fn get_public_base_dir() -> PathBuf {
 #[inline]
 pub fn get_custom_client_staging_dir() -> PathBuf {
     get_public_base_dir()
-        .join("RustDesk")
+        .join(crate::get_app_name())
         .join("RustDeskCustomClientStaging")
 }
 
